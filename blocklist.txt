@@ -385,6 +385,7 @@ forum.utorrent.com
 forum.videogameszone.de
 forum.wordreference.com
 forum.xnxx.com
+forums.linkecu.com
 forums.positech.co.uk
 foxconn.com
 fr.pornhub.com
@@ -488,6 +489,7 @@ hermes-agent.nousresearch.com
 hianime.at
 hianime.io
 hianime.ms
+hianime.to
 hianime9.com.ro
 hinatasoul.com
 hirslanden.ch
@@ -682,8 +684,11 @@ nintendo.com
 nintendo.cz
 nnmarathonrotterdam.nl
 nnnonline.kz
+no-cache.net
+nocache.dev
 noodlemagazine.com
 nordstrom.com
+nordstromrack.com
 northeast.edu
 nosbastidores.com.br
 notfans.com
@@ -786,6 +791,7 @@ proxysite.com
 psychforums.com
 pt.femeixxx.top
 pt.hentais.tube
+pt.lucahtudung.com
 public.tableau.com
 punchng.com
 punhour.com
@@ -873,6 +879,7 @@ skinsort.com
 skroote.com
 sleduj.online
 smartcalculator.sg
+smarty.net
 sniffies.com
 snipershide.com
 sohentais.com

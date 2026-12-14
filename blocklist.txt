@@ -28,6 +28,7 @@ aboutyou.com
 aboutyou.si
 absoluteanime.com
 accuweather.com
+activa.cz
 actu.orange.fr
 adult-sex-games.com
 ahegaotube.com
@@ -141,6 +142,7 @@ aniwatch.ch
 aniwatch.co.ba
 aniwatch.cx
 aniwave.to
+aniworks.net
 aniworld.to
 anix.com.co
 anizm.com.tr
@@ -266,6 +268,7 @@ claude.com
 claudiadipaolo.com
 clevelandcliffs.com
 clinicaphysis.com
+cloudconvert.com
 cnet.com
 co.my.xcelenergy.com
 coingape.com
@@ -281,8 +284,10 @@ constitution.congress.gov
 consumentenbond.nl
 continued-exe.fandom.com
 coreplay.vc
+costco.ca
 coursehero.com
 creepycatalog.com
+cricbuzz.com
 cruz.senate.gov
 css.nothrem.cz
 cug.axisbank.com
@@ -387,6 +392,7 @@ filmesmix.com
 filmesonlinesgratis.org
 filmesporno.xxx
 filtron.co
+finance.si
 findvapeshop.com
 finnvncqb.xzblogs.com
 fintechzoom.com
@@ -401,6 +407,7 @@ forum.fgr.co.uk
 forum.flightradar24.com
 forum.gamer.com.tw
 forum.lowyat.net
+forum.quechoisir.org
 forum.scssoft.com
 forum.utorrent.com
 forum.videogameszone.de
@@ -430,8 +437,11 @@ gdz.top
 ge.xhamster.desi
 gelbooru.com
 geschaeftskunden.telekom.de
+getmd.ma
 githubgames.gitlab.io
 globalseries.digital
+globus.cz
+globusonline.cz
 gluten.apache.org
 gmpartsdirect.com
 gmpartsoutlet.com
@@ -510,6 +520,7 @@ hentaistream.org
 hentaistube.com
 hentaitube.online
 hentaitv.top
+hentaiuniverse.net
 hentaivideos.net
 hentaivideoworld.com
 hentaiweb.com
@@ -542,6 +553,7 @@ info.xvideos.red
 informace-pro-zakazniky.lidl.cz
 innovationslupe.de
 investors.paylocity.com
+ip-watch.org
 ir.homedepot.com
 itch.io
 itforum.com.br
@@ -556,6 +568,7 @@ jlaforums.com
 jobs.entergy.com
 jobs.lidl.de
 joom.com
+journalist.net
 joyn.de
 json-schema.org
 kaas.am
@@ -621,6 +634,7 @@ m.my.mail.ru
 m.tour-beijing.com
 m.wielkiezarcie.com
 ma.tt
+macmdviewer.com
 madame.lefigaro.fr
 makeuseof.com
 makita.fr
@@ -632,6 +646,7 @@ manuals.plus
 mapquest.com
 mapy.com
 marcos.com
+markdownviewer.org
 marksandspencer.com
 mass.gov
 masteranime.vip
@@ -639,6 +654,8 @@ masterlives.wordpress.com
 masterpiecesss.blogspot.com
 mat6tube.com
 mayoclinic.org
+mdhero.app
+mdtoword.org
 media.bis.gov
 mediamarkt.com.tr
 mediamarkt.de
@@ -691,6 +708,7 @@ mskcc.org
 mspc.jp
 mtv-stuttgart.de
 muchohentai.com
+muckrack.com
 muitohentai.com
 mundohentai.net
 muramasa.com.br
@@ -721,6 +739,7 @@ newsroom.bankofamerica.com
 nganime.id
 nhentaihaven.org
 nick.com
+nickcave.com
 nicozon.net
 nigeriabuildingcost.ng
 nintendo.com
@@ -774,7 +793,9 @@ otakubinge.com
 otakukart.com
 outfitter.ramtrucks.com
 outlook.com
+overflow.canine.tools
 overstromingsinformatie.nl
+oxygen.com
 pa.gov
 pages.ebay.co.uk
 particuliers.sg.fr
@@ -794,6 +815,7 @@ pixabay.com
 pl.ccm.net
 playvids.com
 plock-kaelte.de
+pluralistic.net
 pmc.ncbi.nlm.nih.gov
 pnc.com
 pobreflixtvhub.com
@@ -837,6 +859,7 @@ primeflix.lat
 print-technology.com
 programm.ard.de
 proibidoler.com
+proinfobud.ua
 project.github.io
 protonmail.com
 proxysite.com
@@ -880,6 +903,7 @@ roblox-world.ru
 roblox.com
 rockauto.com
 rocketreach.co
+royal-muenchen.de
 rpanimantion.com
 rs.gorenje.com
 rs.hisense.com
@@ -963,6 +987,7 @@ stillslibrary.rte.ie
 stlbase.com
 store-24.nl
 storelocatortool.com
+storeopeninghours.com
 stores.reebok.com
 streamfind.com
 streaming.telefilmsplus.com.br
@@ -977,6 +1002,7 @@ superhentais.com.br
 superuser.com
 support.deepl.com
 support.londoneye.com
+support.sap.com
 support.simba.sg
 support.wix.com
 support.xbox.com
@@ -1076,6 +1102,7 @@ univ-smb.fr
 upjoke.com
 upmenu.com
 us.louisvuitton.com
+userapps.support.sap.com
 users.wix.com
 uts.sirius.online
 v2.hentflix.org

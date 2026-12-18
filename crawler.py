@@ -801,6 +801,203 @@ WHITELIST.update(
     """),
 )
 
+# Domínios removidos da blocklist na revisão manual
+WHITELIST.update(
+    _d("""
+    7esl.com 9gag.com abadis.ir abcnews.com about.google about.rte.ie
+    aboutyou.com aboutyou.si accuweather.com actu.orange.fr adobe.com
+    ahlolbait.com aircanada.com airliners.net
+    airportshuttleofphoenix.com albanycountyny.gov allbiz.com
+    alleima.com allthatsinteresting.com allthings.how almamachinery.com
+    amazon.ca americanliterature.com anime4k.com
+    animebattlearenaaba.fandom.com animevice.fandom.com
+    antikogbrocante.blogspot.com anwalt.de anwalts-atlas.de
+    apache.github.io aparat.com app.roku.com apple.com.cn
+    appliancedepot.com apps.powerapps.com ar15.com arbeitsagentur.de
+    architecturelab.net ardmediathek.de arxiv.org audio-technica.com
+    austria-forum.org autodilypro.cz autotrader.co.uk avvo.com
+    awm-muenchen.de axisbank.com backyardigans.fandom.com
+    baike.baidu.com bank.marksandspencer.com banquemisr.com
+    bareo-isyss.com baumax.cz bbb.wikipedia.de bbc.com bbs.3dmgame.com
+    bbs.csdn.net bbs.scol.com.cn beatsbydre.com berliner-zeitung.de
+    beuningensamen.nl bij12.nl bildungsmonitoring.de bingquizzes.com
+    binnenschifferforum.de bizjournals.com blackfriday.com
+    blog.signalhire.com blog.winzip.com bloxfruitsvalues.gg
+    bookstore.emerald.com bosticktompkinsinc.com boutique.orange.fr
+    boutique.staderennais.com branch.axisbank.com britishmuseum.org
+    britishmuseumlondon.co.uk bucyrustelegraphforum.com
+    buffalohair.wordpress.com buffalowildwings.com bumax-fasteners.com
+    bus.scandlines.de businessinsider.com byggahus.se capetown.travel
+    careers.homedepot.com careers.jaresortshotels.com cargurus.com
+    cars.com casio.com cbe.org.eg cbn.com cbneurope.com cd.cz
+    cdcr.ca.gov cdn.culvers.com cellphones.com.vn ceskedrahy.cz
+    cespportal.hma.eu cflowapps.com ch.com.sg chainsawnerds.com
+    check24.de checkyourgst.com chess.com chevypartspros.com
+    christmasfood.marksandspencer.com cisa.gov citizensinformation.ie
+    citynet.albanyny.gov claims.eyemedvisioncare.com claude.com
+    claudiadipaolo.com clevelandcliffs.com clinicaphysis.com
+    cloudconvert.com cma-cgm.com cnet.com co.my.xcelenergy.com
+    coingape.com commission.europa.eu community.cyberark.com
+    community.ebay.co.uk community.eintracht.de community.teamviewer.com
+    community.xometry.com connect.ramtrucks.com
+    constitution.congress.gov consumentenbond.nl
+    continued-exe.fandom.com costco.ca coursehero.com cricbuzz.com
+    cruz.senate.gov css.nothrem.cz cug.axisbank.com culvers.com
+    cvdeplekkersbeuningen.nl dailymail.com dailywire.com decathlon.in
+    deepl.com deepwiki.com deepwoken.fandom.com dell.com
+    dentalroundup.com desciclopedia.org desktop.com.br destructoid.com
+    detail.chiebukuro.yahoo.co.jp detroityes.com device.report
+    dickssportinggoods.com dictionary.com dictionary.reverso.net
+    dillards.com directfreight.com directory.republicofgreen.com
+    dlelawyers.com docs.cyberark.com docs.looksrare.org
+    docs.svalboard.com dos.fl.gov drehteile-loga.de drivetime.com
+    drivingdirections.com drugs.com dslweb.de dtf.ru duckduck.com
+    eatingwell.com eats-now.com ebay.co.uk edchart.com
+    education.nationalgeographic.org el-djazairia.tv elcinema.com
+    elevenforum.com emerald.com en.wikisource.org en.zalando.de
+    encompasshealth.com encyclopedia.ushmm.org
+    english-grammar-lessons.com entreprises.sg.fr equidia.fr
+    ergo-shoppe.com es.ccm.net es.ramtrucks.com espace-client.orange.fr
+    espn.co.uk espn.com eu.louisvuitton.com exchange.adobe.com
+    extremetools.com eyemedvisioncare.com fbschedules.com fccid.io
+    fcportal.top.ie featheredfarmlife.com feinberg.northwestern.edu
+    fifa.com figuya.com filtron.co finance.si finanztip.de
+    fintechzoom.com fool.com forestofardenhotel.com forum.dcs.world
+    forum.fgr.co.uk forum.flightradar24.com forum.gamer.com.tw
+    forum.lowyat.net forum.quechoisir.org forum.scssoft.com
+    forum.utorrent.com forum.videogameszone.de forum.wordreference.com
+    forums.linkecu.com forums.positech.co.uk foxconn.com
+    freight.scandlines.de fsis.usda.gov galaxus.de gamejolt.com
+    gartenverband-guben.com gate.com gatewayswinford.com gbv-guben.de
+    gdz.top geometrydash.com geometrydash.gg geschaeftskunden.telekom.de
+    getmd.ma githubgames.gitlab.io globus.cz globusonline.cz
+    gluten.apache.org gmpartsdirect.com gmpartsoutlet.com gmx.net
+    go.timesolv.com goldrate24.com google.cz google.fr gostisce-lunca.si
+    gov.ie greendirectory.com gucci.com gutefrage.net gwern.net
+    gymnastik-stuttgart.de halloweencostumes.com handelsblatt.com
+    healthline.com help.teacherspayteachers.com help.telegraaf.nl
+    helpx.adobe.com hermes-agent.nousresearch.com hilfe.gmx.net
+    hirslanden.ch hokiesports.com homedepot.com hoodamath.com
+    humornama.com ibsprobiotics.org idealo.de
+    idioms.thefreedictionary.com idw-online.de ig.com ilhacandles.com
+    index.hr informace-pro-zakazniky.lidl.cz innovationslupe.de
+    investors.paylocity.com ip-watch.org ir.homedepot.com itch.io
+    itforum.com.br itsreleased.com jamieoliver.com jedishop.cz
+    jeuxvideo.com jlaforums.com jobs.entergy.com jobs.lidl.de joom.com
+    journalist.net joyn.de json-schema.org kamilio.com
+    karoline-herfurth.de kaufda.de kavarna-lunca.si kay.com
+    kb.winzip.com kelbank.net kernel.org keystonesafari.com kinopoisk.ru
+    klimashop.de koeln.de konkatsudo.com kraken.com
+    kredit.bankofbaku.com kubernetes.io landdirect.ie
+    landesdatenbank.nrw.de landsofnigeria.com lefigaro.fr legacy.com
+    leroymerlin.fr lesfinesgueules.be letslearnslang.com
+    lgbtqia-characters.fandom.com licensed.contractors lidl.co.uk
+    lidl.cz lidl.de lidl.fr lidl.nl lidl.si lightroomqueen.com
+    littlecaesars.com livescore.com localhealthsignal.com londoneye.com
+    lowes.com lukesmith.neocities.org lurkmore.online m.focus.de
+    m.my.mail.ru m.tour-beijing.com m.wielkiezarcie.com ma.tt
+    macmdviewer.com madame.lefigaro.fr makeuseof.com makita.fr
+    maltshovelneston.co.uk manuals.plus mapquest.com mapy.com marcos.com
+    markdownviewer.org marksandspencer.com mass.gov
+    masterlives.wordpress.com mathworks.com mayoclinic.org mdhero.app
+    mdtoword.org media.bis.gov mediamarkt.com.tr mediamarkt.de
+    meinprospekt.de member.eyemedvisioncare.com met.gov.my meteoblue.com
+    mexico.littlecaesars.com mezhvidovye-retsenzenty.juty.su mi.vote
+    michigan.gov mideast.ramtrucks.com minecraft.fandom.com
+    minecraft.wiki minecraftforum.net minneapolis.org
+    miraculous-br.neocities.org missuniverse.com mlb.com mm2-scripts.ru
+    mo-woodlands.blogspot.com mobile-dictionary.reverso.net
+    mobile.wattpad.com mobileinto.com modrykonik.sk mpbanner.com
+    mskcc.org mspc.jp mssqltips.com mtv-stuttgart.de muckrack.com
+    museivaticani.va mvic.sos.state.mi.us my.clevelandclinic.org
+    my.xcelenergy.com mybroadband.co.za mycustomerservice.cma-cgm.com
+    mydentaladvocate.com mypikpak.com myprocessingportal.cesp.nsa.gov
+    namepros.com nejlevnejsi-knihy.cz new.mta.info news.mit.edu
+    news.xbox.com newsroom.bankofamerica.com nick.com nickcave.com
+    nigeriabuildingcost.ng nintendo.com nintendo.cz
+    nnmarathonrotterdam.nl nnnonline.kz nocache.dev nordstrom.com
+    nordstromrack.com northeast.edu nosbastidores.com.br
+    noticias-gerais.online notiz.blog npiprofile.com nps.gov
+    nsnlookup.com nutanix.com nypost.com oadoi.org obxconnection.com
+    odh.ohio.gov odkazy.seznam.cz oglobo.globo.com okstate.com
+    one-line.com one.com onedoc.ch oneplay.cz online-calculator.com
+    online.hitpaw.com online.theradmin.de onlinebanking.mtb.com
+    openaccount.oregonstatecu.com openculture.com openingstijden.nl
+    opensubtitles.com oregonstatecu.com osuskinner.com osuskins.net
+    outfitter.ramtrucks.com outlook.com overflow.canine.tools
+    overstromingsinformatie.nl owlsports.com oxygen.com pa.gov
+    pages.ebay.co.uk particuliers.sg.fr parts.chevrolet.com patna.nic.in
+    patreon.com paylocity.com pc-helpforum.be penguhost.com
+    penmateapp.com pexels.com philips-hue.com pilotsofamerica.com
+    pinkbike.com pixabay.com pl.ccm.net plock-kaelte.de pluralistic.net
+    pmc.ncbi.nlm.nih.gov pnc.com podcasts.lemonde.fr podcasty.seznam.cz
+    poemuseum.org politico.com politifact.com portal.azure.com
+    portal.nutanix.com portugueselearn.com pos.toasttab.com
+    postpartumdepression.org powerthesaurus.org primaryandsecondary.com
+    print-technology.com programm.ard.de proinfobud.ua project.github.io
+    protonmail.com psychforums.com pubchem.ncbi.nlm.nih.gov
+    public.tableau.com punchng.com punhour.com q.hatena.ne.jp
+    quizlet.com ramtrucks.com rapsinews.ru recepty.cz
+    rechtsabkuerzungen.de recruiting.paylocity.com redfin.com reebok.com
+    regionalstatistik.de research.capetown.travel
+    reservations.staderennais.com reservix.de
+    resourcehub.bakermckenzie.com restaurantfiz.sg
+    restaurants.subway.com retirementliving.com roblox-world.ru
+    roblox.com rockauto.com rocketreach.co royal-muenchen.de
+    rs.gorenje.com rs.hisense.com rsi.ch rte.ie ru.pathofexile.com
+    samsclub.com sarlatimmobilier.com satovi.com sbs.com.au
+    scandlines.de scheidung.org science.nasa.gov scienceinsights.org
+    sciencenews.org screenawake.com scriptblox.com search.google
+    secappslearning.com secure.archiveofourown.org securegiving.cbn.com
+    secureline-jakobgreb.de selecthub.com
+    sellerblog.teacherspayteachers.com sellercentral.amazon.it seznam.cz
+    sf-fantasy.de sgpbusiness.com sgwatches.com.sg shop.thebeachboys.com
+    shopee.sg shopuk.thebeachboys.com shutterstock.com siemens.com
+    signalhire.com simba.sg simkl.com skins.osuck.net skinsort.com
+    slovnik.seznam.cz smartcalculator.sg smarty.net snipershide.com
+    soranews24.com spanishdict.com spirithalloween.com sportix.at
+    sports.orange.fr sskm.de stablecoininsider.com staderennais.com
+    stahuj.cz starfall.com start.workcenter.xometry.com
+    startergenerator.com staryygorod.ru statista.com statmuse.com
+    stillslibrary.rte.ie stlbase.com store-24.nl store.starfall.com
+    storelocatortool.com storeopeninghours.com stores.reebok.com
+    streamfind.com stuckegroup.com subway.com sunrise.ch superuser.com
+    support.deepl.com support.londoneye.com support.sap.com
+    support.simba.sg support.wix.com support.xbox.com svalboard.com
+    sweclockers.com swiss-heart-clinic.com sythe.org ta3weem.com
+    tabelionatonesken.com.br tableau.com tailte.ie tal.sg
+    tartessos-games.itch.io tasteofhome.com
+    taxation-customs.ec.europa.eu tc-seeblick.ch teacherspayteachers.com
+    techbaked.com techtudo.com.br telegraaf.nl telekom.de
+    telekomhilft.telekom.de tenforums.com teslarati.com the-sun.com
+    thebeachboys.com thecheesecakefactory.com thecloroxcompany.com
+    theguardian.com them.us thenorthface.com theredheadedtraveler.com
+    thesaurus.com thespruce.com thewatchcatalog.com thomasedison.org
+    thompsonfh.net ticketing.britishmuseum.org ticketing.londoneye.com
+    timesolv.com timex.com tippsling.de toccataclassics.com
+    tollbrothers.com top.ie toprecepty.cz totemshop.com tour-beijing.com
+    trademo.com translate.google.cz travelmath.com travelpander.com
+    trends.google.cz trends.google.fr trentonmi.org tripadvisor.com
+    tropedia.fandom.com trulia.com trysnow.com tv.orange.fr tvtropes.org
+    tw200forum.com tylenol.com tyler-brown.com tylerequipment.com
+    typologycentral.com uat.axisbank.com uk.mathworks.com ulmf.org
+    univ-smb.fr upjoke.com upmenu.com us.louisvuitton.com
+    userapps.support.sap.com users.wix.com usselfstorage.com
+    uts.sirius.online vakantieparkennederland.nl vcahospitals.com
+    visitmercercountypa.com visitseattle.org vk.ru voltairinc.com wa.me
+    waipu.tv walla.co.il washingtoninstitute.org watchcapital.com.sg
+    watchhouse.de watchpapst.de wattpad.com wayfair.com webmd.com
+    webtoons.com well-brueder.de wenwen.sogou.com weplayretro.games
+    westcler.org wetter.com wfaa.com whopassedon.com wielkiezarcie.com
+    wiki.urbandead.com wikipedia.de winzip.com wix.com woman.ru
+    woocommerce.com word.cloud.microsoft wordsanswers.info
+    wordunscrambler.net worldtimebuddy.com wowcalc.net wowhead.com
+    xbox.com xboxdesignlab.xbox.com xometry.com yahooinc.com yeggi.com
+    yourparismarket.com yt-industries.com zalora.sg zdnet.fr zillow.com
+    zoek.officielebekendmakingen.nl zollabkuerzungen.de
+    """),
+)
+
 # Sufixos oficiais. A função de whitelist precisa tratá-los
 # separadamente para cobrir todos os subdomínios.
 WHITELIST_SUFFIXOS = {
